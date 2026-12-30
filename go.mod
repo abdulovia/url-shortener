@@ -1,6 +1,6 @@
 module url-shortener
 
-go 1.20
+go 1.22
 
 require (
 	github.com/brianvoe/gofakeit/v6 v6.22.0
@@ -17,7 +17,7 @@ require (
 require (
 	github.com/BurntSushi/toml v1.1.0 // indirect
 	github.com/ajg/form v1.5.1 // indirect
-	github.com/andybalholm/brotli v1.0.4 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/fatih/color v1.15.0 // indirect
 	github.com/fatih/structs v1.1.0 // indirect
